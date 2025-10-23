@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    /* border: 1px solid red; */
+    display: grid;
+    gap: 9px;
+    padding: 9px;
+     background-color:rgb(255,183,3);
+    box-shadow: 10px 10px 90px 10px rgb(255,94,0) inset;
+}
+.child-1
+{
+    background-color: rgb(19,232,19);
+     grid-column: 1/3;
+     padding: 20px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 2rem;
+}
+.child-2
+{
+    background-color: rgb(19, 232, 19);
+    grid-column: 1/2;
+    grid-row: 2/4;
+    padding: 20px;
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 2rem;
+}
+.child-3{
+    background-color: rgb(19, 232, 19);
+    grid-column: 2/3;
+    padding: 20px;
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 2rem;
+}
+.child-4
+{
+    background-color: rgb(19, 232, 19);
+    grid-column: 2/3;
+    padding: 20px;
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 2rem;
+}
+.child-5
+{
+    background-color: rgb(19, 232, 19);
+    grid-column: 1/3;
+    padding: 20px;
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 2rem;
+}
